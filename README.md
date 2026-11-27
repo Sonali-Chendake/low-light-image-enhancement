@@ -574,23 +574,6 @@ python scripts/evaluate.py \
 
 ---
 
-## 📜 Citation
-
-If you find this research, code, or benchmark data helpful in your work, please cite our IEEE Access paper:
-
-```bibtex
-@article{chendake2026physretinexnet,
-  author    = {Chendake, Sonali and Shinde, Subhash and Sengupta, Joy and Patil, Shruti},
-  title     = {PhysRetinexNet: A Physics-Informed Reversible Retinex Framework for Low-Light Image Enhancement Addressing Noise Amplification, Overexposure, and Colour Distortion},
-  journal   = {IEEE Access},
-  volume    = {14},
-  pages     = {1--18},
-  year      = {2026},
-  doi       = {10.1109/ACCESS.2026.XXXXXXX}
-}
-```
-
----
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
